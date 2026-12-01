@@ -149,6 +149,7 @@ tmp
 temp/
 .tmp*
 *.bak
+*.bak-*
 *.backup
 *.old
 
@@ -170,6 +171,12 @@ mcp.db-shm
 mcp.db-wal
 db.sqlite3
 db_path/
+
+# ========================================
+# Local sibling checkouts
+# ========================================
+# The web UI lives in its own repository; a checkout here must never be committed.
+/client/
 
 pdm.lock
 .pdm-python
